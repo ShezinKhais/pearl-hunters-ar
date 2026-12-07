@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef8ddbfcef667b844aee60f7d63c59fc, type: 3}
+  m_Name: SfxOverrides
+  m_EditorClassIdentifier: PearlHunters::PearlHunters.SfxOverrides
+  entries:
+  - sfx: 22
+    clip: {fileID: 8300000, guid: 784ea8df33909874fbb2f4914b854160, type: 3}
+  - sfx: 23
+    clip: {fileID: 8300000, guid: e78d3a6c880d0df428664e2fa5c0d17d, type: 3}
+  - sfx: 24
+    clip: {fileID: 8300000, guid: 7f400e76a12a81c4ebfa67d400f7f12b, type: 3}
+  - sfx: 34
+    clip: {fileID: 8300000, guid: 1835946ae255a8d4c94d637de3d174be, type: 3}
+  - sfx: 13
+    clip: {fileID: 8300000, guid: 7f481f6923a89f24db24078d20cc0569, type: 3}
+  - sfx: 12
+    clip: {fileID: 8300000, guid: 515569c15d084f44e85e4d0a36e89c1a, type: 3}
+  - sfx: 14
+    clip: {fileID: 8300000, guid: c1cda5e807512a343ba56a089b98ca54, type: 3}
+  - sfx: 32
+    clip: {fileID: 8300000, guid: 3766d964c796b7d48b3f016b14272d0b, type: 3}
+  - sfx: 15
+    clip: {fileID: 8300000, guid: e50982b7e7425d04793de84fc6e1d169, type: 3}
+  - sfx: 28
+    clip: {fileID: 8300000, guid: 4ed77d9054720c7489bc507218103fd7, type: 3}
+  - sfx: 29
+    clip: {fileID: 8300000, guid: 1a1e315bd72d89e439569aa6626936ae, type: 3}
+  - sfx: 31
+    clip: {fileID: 8300000, guid: 3e1c37cbc15863a4dab5db178740c0bb, type: 3}
+  - sfx: 36
+    clip: {fileID: 8300000, guid: 0ffb3d94396cbd54795bffc92c4856ec, type: 3}
+  - sfx: 37
+    clip: {fileID: 8300000, guid: e4fdcdc804744ce4f8e6cc07c3d3e654, type: 3}
+  - sfx: 38
+    clip: {fileID: 8300000, guid: 08cf5af6486c16e42bc19259524a43d5, type: 3}
+  - sfx: 8
+    clip: {fileID: 8300000, guid: ff39fb723ee32db4ebc7f6105c3ba433, type: 3}
+  - sfx: 39
+    clip: {fileID: 8300000, guid: ff39fb723ee32db4ebc7f6105c3ba433, type: 3}
+  - sfx: 0
+    clip: {fileID: 8300000, guid: 9908eef5762e3fc448e5df6c6936e420, type: 3}
+  - sfx: 33
+    clip: {fileID: 8300000, guid: 0ecf5880c52c3d84db46b3335716ffcd, type: 3}

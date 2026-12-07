@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pearl Hunters Sound Board</title>
+<style>
+:root { --bg:#f6f1e7; --panel:#fffaf0; --ink:#1f2a33; --muted:#5d6b75; --line:#e3d8c3; --gold:#a8741a; --rec:#1f6f78; --syn:#7a5aa8; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0b1a24; --panel:#112532; --ink:#f1ead9; --muted:#9fb3bf; --line:#22404f; --gold:#e2b55a; --rec:#4fc3b8; --syn:#b79be0; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+header { padding:32px 16px 8px; max-width:1100px; margin:auto; }
+h1 { margin:0 0 4px; font-size:28px; letter-spacing:.5px; }
+header p { margin:0; color:var(--muted); }
+main { max-width:1100px; margin:auto; padding:8px 16px 48px; }
+h2 { font-size:13px; text-transform:uppercase; letter-spacing:2px; color:var(--gold); margin:28px 0 12px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(290px, 1fr)); gap:12px; }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:14px; }
+.head { display:flex; align-items:center; gap:8px; }
+h3 { margin:0; font-size:16px; }
+.use { margin:4px 0 10px; color:var(--muted); font-size:14px; min-height:2.6em; }
+audio { width:100%; height:36px; }
+.meta { margin:8px 0 0; font-size:12px; color:var(--muted); display:flex; gap:8px; align-items:baseline; flex-wrap:wrap; }
+.badge { font-size:11px; font-weight:600; padding:1px 7px; border-radius:99px; border:1px solid currentColor; white-space:nowrap; }
+.rec { color:var(--rec); } .syn { color:var(--syn); } .loop { color:var(--gold); margin-left:auto; }
+.src { overflow-wrap:anywhere; }
+</style></head>
+<body>
+<header><h1>Pearl Hunters Sound Board</h1>
+<p>40 game sounds, excluding the guide's voice lines. 19 are real recordings from the Sonniss GDC 2023/2024 bundles; the rest are synthesised in code.</p></header>
+<main><section><h2>Underwater world</h2><div class="grid">
+      <article class="card">
+        <div class="head"><h3>Underwater Ambience</h3><span class="badge loop">Loop</span></div>
+        <p class="use">Underwater bed of moving water</p>
+        <audio controls preload="none" loop src="audio/UnderwaterAmbienceLoop.wav"></audio>
+        <p class="meta"><span class="badge rec">Recording</span><span class="src">Sonniss GDC: UWM027</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Bubbles</h3><span class="badge loop">Loop</span></div>
+        <p class="use">Bubbles rising from the seabed</p>
+        <audio controls preload="none" loop src="audio/BubblesLoop.wav"></audio>
+        <p class="meta"><span class="badge rec">Recording</span><span class="src">Sonniss GDC: WATRUndwtr_Evolving Underwater Bubbles_JSE_WIM</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Creak</h3><span class="badge loop">Loop</span></div>
+        <p class="use">The wreck creaking</p>
+        <audio controls preload="none" loop src="audio/CreakLoop.wav"></audio>
+        <p class="meta"><span class="badge rec">Recording</span><span class="src">Sonniss GDC: DOORGate_Wooden Metal Hinge Creaks_Jake Fielding_Squeaky Gates</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Underwater Music</h3><span class="badge loop">Loop</span></div>
+        <p class="use">Underwater music</p>
+        <audio controls preload="none" loop src="audio/UnderwaterMusicLoop.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Portal Enter</h3></div>
+        <p class="use">Stepping into the portal (the plunge)</p>
+        <audio controls preload="none" src="audio/PortalEnter.wav"></audio>
+        <p class="meta"><span class="badge rec">Recording</span><span class="src">Sonniss GDC: WATRImpt_Impact20_InMotionAudio_Submerge</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Teleport</h3></div>
+        <p class="use">Teleporting between underwater rings</p>
+        <audio controls preload="none" src="audio/Teleport.wav"></audio>
+        <p class="meta"><span class="badge rec">Recording</span><span class="src">Sonniss GDC: Bluezone_BC0298_designed_water_texture_014</span></p>
+      </article></div></section><section><h2>Heritage moments</h2><div class="grid">
+      <article class="card">
+        <div class="head"><h3>Rope Tug</h3></div>
+        <p class="use">Tugging the seib&#x27;s rope</p>
+        <audio controls preload="none" src="audio/RopeTug.wav"></audio>
+        <p class="meta"><span class="badge rec">Recording</span><span class="src">Sonniss GDC: BOATMech_EXT Small yacht, rope moving through metal_RogueWaves_YachtMarina</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Water Burst</h3></div>
+        <p class="use">Rush of bubbles: the rope haul, breath release</p>
+        <audio controls preload="none" src="audio/WaterBurst.wav"></audio>
+        <p class="meta"><span class="badge rec">Recording</span><span class="src">Sonniss GDC: Bluezone_BC0298_designed_water_impact_006</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Breath In</h3></div>
+        <p class="use">Deep breath before holding it with the fattam</p>
+        <audio controls preload="none" src="audio/BreathIn.wav"></audio>
+        <p class="meta"><span class="badge rec">Recording</span><span class="src">Sonniss GDC: HMNBrth_Human, Adult, Male, Breathe, Mouth, Slow,_UberDuo_INHL</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Gasp</h3></div>
+        <p class="use">Gasp for air after the breath-hold</p>
+        <audio controls preload="none" src="audio/Gasp.wav"></audio>
+        <p class="meta"><span class="badge rec">Recording</span><span class="src">Sonniss GDC: HMNBrth_Human, Adult, Male, Breath, Surprise, Gasp_UberDuo_INHL_17</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Wood Knock</h3></div>
+        <p class="use">Fitting the fattam nose clip</p>
+        <audio controls preload="none" src="audio/WoodKnock.wav"></audio>
+        <p class="meta"><span class="badge rec">Recording</span><span class="src">Sonniss GDC: WOODImpt_Drops20_InMotionAudio_Wood</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Shell Open</h3></div>
+        <p class="use">Prising an oyster open</p>
+        <audio controls preload="none" src="audio/ShellOpen.wav"></audio>
+        <p class="meta"><span class="badge rec">Recording</span><span class="src">Sonniss GDC: WOODBrk_Snap09_InMotionAudio_Wood</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Drum Hit</h3></div>
+        <p class="use">Striking the nahham&#x27;s frame drum</p>
+        <audio controls preload="none" src="audio/DrumHit.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Nahma</h3><span class="badge loop">Loop</span></div>
+        <p class="use">The crew&#x27;s work-song rhythm (drum, claps, drone)</p>
+        <audio controls preload="none" loop src="audio/NahmaLoop.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article></div></section><section><h2>The pearl chest</h2><div class="grid">
+      <article class="card">
+        <div class="head"><h3>Chest Unlock</h3></div>
+        <p class="use">The key turns in the chest lock</p>
+        <audio controls preload="none" src="audio/ChestUnlock.wav"></audio>
+        <p class="meta"><span class="badge rec">Recording</span><span class="src">Sonniss GDC: Closing Latches 4</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Chest Creak</h3></div>
+        <p class="use">The chest lid creaking open</p>
+        <audio controls preload="none" src="audio/ChestCreak.wav"></audio>
+        <p class="meta"><span class="badge rec">Recording</span><span class="src">Sonniss GDC: DOORCreak_Wooden Door, Opening and Closing 09_RogueWaves_CreakingDoor</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Chest Open</h3></div>
+        <p class="use">The chest bursts open (musical swell)</p>
+        <audio controls preload="none" src="audio/ChestOpen.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Coins Spill</h3></div>
+        <p class="use">Coins shifting as the chest opens</p>
+        <audio controls preload="none" src="audio/CoinsSpill.wav"></audio>
+        <p class="meta"><span class="badge rec">Recording</span><span class="src">Sonniss GDC: falling_coins_rotation_1</span></p>
+      </article></div></section><section><h2>The hunt in your room</h2><div class="grid">
+      <article class="card">
+        <div class="head"><h3>Scan Complete</h3></div>
+        <p class="use">The floor scan finishes</p>
+        <audio controls preload="none" src="audio/ScanComplete.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Clue Chime</h3><span class="badge loop">Loop</span></div>
+        <p class="use">Hot/cold chime from each hidden treasure</p>
+        <audio controls preload="none" loop src="audio/ClueChimeLoop.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Pickup</h3></div>
+        <p class="use">Grabbing a treasure</p>
+        <audio controls preload="none" src="audio/Pickup.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Release</h3></div>
+        <p class="use">Letting go of a treasure</p>
+        <audio controls preload="none" src="audio/Release.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Socket Snap</h3></div>
+        <p class="use">Storing a treasure on the wrist</p>
+        <audio controls preload="none" src="audio/SocketSnap.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Map Unfold</h3></div>
+        <p class="use">Unfolding the captain&#x27;s map</p>
+        <audio controls preload="none" src="audio/MapUnfold.wav"></audio>
+        <p class="meta"><span class="badge rec">Recording</span><span class="src">Sonniss GDC: PAPRHndl_Large Book Squeak Page Turn_ 01_MWSFX_CDAP</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Combine</h3></div>
+        <p class="use">Joining the shell and map into the Pearl Map</p>
+        <audio controls preload="none" src="audio/Combine.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Sparkle</h3></div>
+        <p class="use">Pearl Map pings the portal, a moment completes</p>
+        <audio controls preload="none" src="audio/Sparkle.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Portal Hum</h3><span class="badge loop">Loop</span></div>
+        <p class="use">The portal&#x27;s hum</p>
+        <audio controls preload="none" loop src="audio/PortalHumLoop.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Portal Open</h3></div>
+        <p class="use">The portal opens</p>
+        <audio controls preload="none" src="audio/PortalOpen.wav"></audio>
+        <p class="meta"><span class="badge rec">Recording</span><span class="src">Sonniss GDC: Bluezone_BC0298_designed_water_transition_impact_017</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Harbour</h3><span class="badge loop">Loop</span></div>
+        <p class="use">Sea lapping outside the majlis window</p>
+        <audio controls preload="none" loop src="audio/HarbourLoop.wav"></audio>
+        <p class="meta"><span class="badge rec">Recording</span><span class="src">Sonniss GDC: WATRLap_Lake Small Sandy Beach Loop_Cascadia Shore Waves</span></p>
+      </article></div></section><section><h2>Puzzle, quiz and results</h2><div class="grid">
+      <article class="card">
+        <div class="head"><h3>Correct Tile</h3></div>
+        <p class="use">Correct puzzle tile / correct quiz answer</p>
+        <audio controls preload="none" src="audio/CorrectTile.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Wrong Tile</h3></div>
+        <p class="use">Wrong puzzle tile / wrong quiz answer</p>
+        <audio controls preload="none" src="audio/WrongTile.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Puzzle Solved</h3></div>
+        <p class="use">Pearling season put in order</p>
+        <audio controls preload="none" src="audio/PuzzleSolved.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Fact Unlock</h3></div>
+        <p class="use">A heritage fact is added to the gallery</p>
+        <audio controls preload="none" src="audio/FactUnlock.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Star Pop</h3></div>
+        <p class="use">Each pearl rating appearing on the results</p>
+        <audio controls preload="none" src="audio/StarPop.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article></div></section><section><h2>Menus and music</h2><div class="grid">
+      <article class="card">
+        <div class="head"><h3>Ui Click</h3></div>
+        <p class="use">Pressing any menu button</p>
+        <audio controls preload="none" src="audio/UiClick.wav"></audio>
+        <p class="meta"><span class="badge rec">Recording</span><span class="src">Sonniss GDC: UIClick_Select Middle 29_RSCPC_USIN</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Ui Hover</h3></div>
+        <p class="use">Pointing at a button</p>
+        <audio controls preload="none" src="audio/UiHover.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Ui Back</h3></div>
+        <p class="use">Closing a panel</p>
+        <audio controls preload="none" src="audio/UiBack.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Page Turn</h3></div>
+        <p class="use">Tutorial pages</p>
+        <audio controls preload="none" src="audio/PageTurn.wav"></audio>
+        <p class="meta"><span class="badge rec">Recording</span><span class="src">Sonniss GDC: PAPRHndl_Large Book Squeak Page Turn_ 01_MWSFX_CDAP</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Menu Music</h3><span class="badge loop">Loop</span></div>
+        <p class="use">Menu music (Hijaz drone and melody)</p>
+        <audio controls preload="none" loop src="audio/MenuMusicLoop.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article>
+      <article class="card">
+        <div class="head"><h3>Guide Murmur</h3></div>
+        <p class="use">Guide murmur when a line has no voice clip</p>
+        <audio controls preload="none" src="audio/GuideMurmur.wav"></audio>
+        <p class="meta"><span class="badge syn">Synthesised</span><span class="src">Generated in code (SynthKit)</span></p>
+      </article></div></section></main>
+</body></html>

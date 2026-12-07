@@ -1,0 +1,35 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+*.unityproj
+.vs/
+.vscode/
+.idea/
+*.pdb
+*.mdb
+*.apk
+*.aab
+crashlytics-buildid.txt
+sysinfo.txt
+
+# Large or regenerable outputs
+/Docs/Showcase/video/
+/Docs/Showcase/*.zip
+/Tools/blender/cache/
+*.zip
+__pycache__/
+ignore.conf

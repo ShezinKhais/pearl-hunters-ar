@@ -1,0 +1,13 @@
+Play-through audit
+0.0s [Log] [PearlHunters] Menu -> Scan
+0.3s [Log] [PearlHunters] XR did not start with Play. Waiting for the headset: put it on and make sure Quest Link is active.
+0.7s [Log] [PearlHunters] Scan -> Riddle
+2.8s [Log] [PearlHunters] Riddle -> Hunt
+15.0s [Log] [PearlHunters] Hunt -> Puzzle
+15.1s [Log] [PearlHunters] Puzzle -> Departure
+15.4s [Log] [PearlHunters] Departure -> Voyage
+25.8s [Log] [PearlHunters] Voyage -> Underwater
+31.5s [Log] [PearlHunters] Underwater -> Chest
+37.7s [Log] [PearlHunters] Chest -> Ascent
+38.7s [Log] [PearlHunters] Ascent -> Homecoming
+42.1s [Log] [PearlHunters] Homecoming -> Results

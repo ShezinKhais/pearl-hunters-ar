@@ -1,0 +1,72 @@
+PEARL HUNTERS AR - HOW TO RUN
+==============================
+
+A VR / mixed-reality game about the UAE's pearl-diving heritage, for Meta Quest 3.
+
+Unity version: 6000.6.4f1 (Unity 6), Universal Render Pipeline
+XR: OpenXR + XR Interaction Toolkit 3.7
+Scenes (in Build Settings): Assets/PearlHunters/Scenes/PH_Main.unity  (majlis, shore, boat)
+                            Assets/PearlHunters/Scenes/PH_Underwater.unity  (the pearl beds)
+
+
+OPTION A - RUN IN THE UNITY EDITOR
+----------------------------------
+1. Open the project folder in Unity Hub with Unity 6000.6.4f1.
+2. Open Assets/PearlHunters/Scenes/PH_Main.unity.
+3. For VR: connect the Quest 3 to the PC with Quest Link (cable) or Air Link,
+   with the Meta Quest Link app running and set as the OpenXR runtime.
+4. Press Play (or menu Pearl Hunters > Play From Main Scene).
+   The game runs in the headset. Without a headset it falls back to
+   keyboard and mouse automatically.
+
+
+OPTION B - RUN THE PC BUILD (no Unity needed)
+---------------------------------------------
+1. Start the Meta Quest Link app on the PC and connect the headset with
+   Link or Air Link.
+2. Run Builds/PC/PearlHuntersAR.exe.
+   Keep the whole Builds/PC folder together; the exe needs the
+   PearlHuntersAR_Data folder and DLLs next to it.
+   Without a headset it opens in a window with keyboard and mouse.
+
+Note: the delivered build is PC VR over Quest Link / Air Link. There is no
+standalone Quest APK (Android Build Support is not installed).
+
+
+HEADSET CONTROLS (Quest Touch controllers)
+------------------------------------------
+Grip            grab objects (dallah, finjan, keepsakes, clues, dive gear)
+Trigger         use / press buttons on panels
+Left stick      walk / swim
+Right stick     turn; enlarges / shrinks an object while you hold it
+Pointer ray     aim at the glowing anchors underwater to teleport
+                (teleport and snap turn are underwater only; above water you walk)
+B               toggle the right-hand pointer ray
+Menu (left)     pause / wrist menu
+
+
+KEYBOARD AND MOUSE (when no headset is connected)
+-------------------------------------------------
+WASD / arrow keys    walk
+Right mouse (hold)   look around
+Left click           grab / press buttons
+R (hold)             tilt what you hold (pour gahwa)
+F                    use what you hold
+Scroll               enlarge / shrink what you hold
+I                    store it on your wrist
+M                    menu
+H                    show / hide the controls
+
+
+HOW TO PLAY
+-----------
+1. Press Start in the main menu. Bu Saeed welcomes you to his majlis.
+2. Pour gahwa from the dallah into a finjan; open the mandoos and pick up
+   the keepsakes.
+3. Find the three crew treasures (map, shell, key). They glow, hum and
+   vibrate more as you get closer. Combine the shell and map into the
+   Pearl Map, then put the pearling season in order to open the way.
+4. Walk out to the jetty, board the sambuk and sail to the pearl bank.
+   Put on the fattam, khabat and dayeen and take hold of the hajar to dive.
+5. Explore the reef, find the wreck and open the chest with the key to
+   recover Al-Qamar. Sail home for your score and the Pearl Quiz.

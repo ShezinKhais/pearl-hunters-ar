@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/PearlHunters/Scenes/PH_Main.unity
+    guid: 7e4cc6ccedacd7740a7c01be6653dc88
+  - enabled: 1
+    path: Assets/PearlHunters/Scenes/PH_Underwater.unity
+    guid: 7ad563a96777664418fd6f27d5a500f2
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: c66cabe3a3f0d1848999521572fb0f33, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 6cbd15a9baaa33044843aef6a7c8ed5e, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: efbf2d2de55e7f643858cd63c30ba516, type: 2}
