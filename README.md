@@ -81,7 +81,7 @@ Run the tests from **Window > General > Test Runner** (EditMode), or with `Pearl
 
 ## Credits
 
-Designed and developed by **Mohammad Shezin Khaiser** for Virtual and Augmented Reality (CSCI388).
+Designed and developed by **Mohamed Shezin Khaiser** for Virtual and Augmented Reality (CSCI388).
 
 - Bu Saeed's base avatar: [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox) (MIT licence)
 - Sound effects: [Sonniss #GameAudioGDC](https://sonniss.com/gameaudiogdc) bundles
